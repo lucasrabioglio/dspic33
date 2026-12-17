@@ -1,0 +1,6 @@
+*.bak
+*.lck
+*_prl
+*_pro
+*-cache
+*-backups
